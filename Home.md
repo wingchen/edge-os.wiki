@@ -1,3 +1,5 @@
+![dashborad](https://github.com/wingchen/edge-os/assets/798321/9c14976b-2f37-488c-9736-99777e833773)
+
 Welcome to the edge-os Docs! Here are the docs for EdgeOS.
 
 1. [Creating an account or logging in](https://github.com/wingchen/edge-os/wiki/Creating-an-account-or-logging-in)

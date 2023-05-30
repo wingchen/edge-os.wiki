@@ -1,6 +1,6 @@
 Welcome to the edge-os Docs! Here are the docs for EdgeOS.
 
-1. Creating an account or logging in
+1. [Creating an account or logging in](https://github.com/wingchen/edge-os/wiki/Creating-an-account-or-logging-in)
 2. Creating a team for your edges
 3. Getting an edge connected to your team
 4. Connecting into your edge with SSH

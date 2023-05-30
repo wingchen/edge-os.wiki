@@ -1,5 +1,3 @@
-# Creating an account or logging in
-
 At the moment, EdgeOS allows only oauth login from Google or Github. You will be able to create an account and login as long as you have an account in either platform.
 
 To login, all you need to do is to go to [https://edgeos.sailoi.com/login](https://edgeos.sailoi.com/login), and click into either of the buttons to proceed.

@@ -9,7 +9,7 @@ Welcome to the edge-os Docs! Here are the docs for EdgeOS.
 5. Adding members or admins to your team
 6. [Sending or getting files from edges with scp](https://github.com/wingchen/edge-os/wiki/Sending-or-getting-files-from-edges-with-scp)
 7. Connecting into your edge with xrdp for Windows-like GUI
-8. Check the basic metrics of your edge, including tegra GPU
+8. [Check the basic metrics of your edge, including tegra GPU](https://github.com/wingchen/edge-os/wiki/Check-the-basic-metrics-of-your-edge,-including-tegra-GPU)
 9. Send custom metrics to EdgeOS from edge
 
 Please feel free to reach out to [EdgeOS Support](https://edge.sailoi.com/#support) for any information.

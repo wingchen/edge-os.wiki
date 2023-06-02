@@ -7,7 +7,7 @@ Welcome to the edge-os Docs! Here are the docs for EdgeOS.
 3. [Getting an edge connected to your team, or updating a connected edge](https://github.com/wingchen/edge-os/wiki/Getting-an-edge-connected-to-your-team,-or-updating-a-connected-edge)
 4. [Connecting into your edge via SSH](https://github.com/wingchen/edge-os/wiki/Connecting-into-your-edge-via-SSH)
 5. Adding members or admins to your team
-6. Sending or getting files from edges with scp
+6. [Sending or getting files from edges with scp](https://github.com/wingchen/edge-os/wiki/Sending-or-getting-files-from-edges-with-scp)
 7. Connecting into your edge with xrdp for Windows-like GUI
 
 Please feel free to reach out to [EdgeOS Support](https://edge.sailoi.com/#support) for any information.

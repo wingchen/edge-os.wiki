@@ -1,1 +1,1 @@
-copy right EdgeOS
+©EdgeOS at sailoi.com

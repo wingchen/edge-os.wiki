@@ -37,3 +37,11 @@ Your local port `3389` is connected to your edge port `3389`. You are ready to u
 ## Connect it via Connect on Linux
 
 I usually use [GNOME connections](https://gitlab.gnome.org/GNOME/connections) here. Please feel free to use anything you prefer.
+
+Connect to `localhost:3389` in your remote desktop client:
+![tunneling_2](https://github.com/wingchen/edge-os/assets/798321/4fecd998-8bf0-48e6-8fc9-449c57dc7624)
+
+If all good, you will see the UI soon after.
+![tunneling_3](https://github.com/wingchen/edge-os/assets/798321/2344b9e1-a55a-40d9-9ebc-a42b018d2ef8)
+
+**NOTE: You might need to use a different user to log into remote desktop UI in some systems. Some systems simply do not like tunneling and doing rdp at the same time with the same user.**

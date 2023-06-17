@@ -1,0 +1,42 @@
+This page explains how EdgeOS cloud and edge are built.
+
+## EdgeOS Cloud
+
+EdgeOS Cloud is built with elixir (Phoenix Framework)[https://www.phoenixframework.org/]. The main reason for using elixir here is for it's the OTP (Open Telecom Platform) libraries that ships with it's Erlang code under the hood. It makes cluster management and IO so easy.
+
+### Elixir and mix on your build machine
+
+To build EdgeOS Cloud from source, you need to use `mix`, which comes with standard elixir installation on your build machine. 
+
+For OS like ubuntu, you can use the following commands to install elixir.
+
+```
+wget https://packages.erlang-solutions.com/erlang-solutions_1.0_all.deb
+sudo dpkg -i erlang-solutions_1.0_all.deb
+sudo apt-get update
+sudo apt-get install esl-erlang
+sudo apt-get install elixir
+```
+
+After it's done, try this command to see if your mix is working.
+
+```
+mix --help
+```
+
+### building EdgeOS Cloud
+
+With mix installed, building EdgeOS Cloud because super simple.
+
+1. `cd` into `edge-os/cloud`
+2. do `mix deps.get` to download all dependencies in under the folder above
+3. finally, do `MIX_ENV=prod mix release` to build EdgeOS Cloud for production environment
+4. your built binaries will be in `edge-os/cloud/_build/prod/rel/edge_os_cloud` folder
+
+Please refer to the following post to know how to use it.
+
+## EdgeOS Edge (WIP)
+
+EdgeOS Edge built with Rust. The main reason why Rust is chosen, instead of Golang, is because I like it better and I would like to work on it more. Rust is also a very mature system software language. It compiles to native code, it's makes code safe, and it's super fast.
+
+To build EdgeOS Edge from source, you will need to download `cargo`.

@@ -2,7 +2,7 @@ This page explains how EdgeOS cloud and edge are built.
 
 ## EdgeOS Cloud
 
-EdgeOS Cloud is built with elixir (Phoenix Framework)[https://www.phoenixframework.org/]. The main reason for using elixir here is for it's the OTP (Open Telecom Platform) libraries that ships with it's Erlang code under the hood. It makes cluster management and IO so easy.
+EdgeOS Cloud is built with elixir [Phoenix Framework](https://www.phoenixframework.org/). The main reason for using elixir here is for it's the OTP (Open Telecom Platform) libraries that ships with it's Erlang code under the hood. It makes cluster management and IO so easy.
 
 ### Elixir and mix on your build machine
 
@@ -21,7 +21,7 @@ sudo apt-get install elixir
 After it's done, try this command to see if your mix is working.
 
 ```
-mix --help
+mix --version
 ```
 
 ### building EdgeOS Cloud
@@ -35,8 +35,30 @@ With mix installed, building EdgeOS Cloud because super simple.
 
 Please refer to the following post to know how to use it.
 
-## EdgeOS Edge (WIP)
+## EdgeOS Edge
 
 EdgeOS Edge built with Rust. The main reason why Rust is chosen, instead of Golang, is because I like it better and I would like to work on it more. Rust is also a very mature system software language. It compiles to native code, it's makes code safe, and it's super fast.
 
-To build EdgeOS Edge from source, you will need to download `cargo`.
+### Rust and cargo on your build machine
+
+To build EdgeOS Edge from source, we need to use `cargo`, which comes with standard Rust installation too. A simple command below should get your environment:
+
+```
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+After it's done, try this command to see if your cargo is working.
+
+```
+cargo --version
+```
+
+### building EdgeOS Edge
+
+With cargo working, building EdgeOS Edge because super simple too.
+
+1. `cd` into `edge-os/edge`
+2. do `cargo build --release` to build EdgeOS Cloud for production environment
+3. your built binaries will be in `edge-os/edge/target/` folder
+
+Please refer to the following post to know how to use it.

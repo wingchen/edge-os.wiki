@@ -19,7 +19,7 @@ Welcome to the edge-os Docs! Here are the docs for EdgeOS. A hosted version can 
 ## Advanced
 
 1. [Building EdgeOS for cloud and edge](https://github.com/wingchen/edge-os/wiki/Building-EdgeOS-for-cloud-and-edge)
-2. Deploying EdgeOS to self-hosted cloud
+2. [Deploying EdgeOS to self-hosted cloud](https://github.com/wingchen/edge-os/wiki/Deploying-EdgeOS-to-self-hosted-cloud)
 3. Deploying EdgeOS to edge to connect to your self-hosted cloud
 4. Send custom metrics to EdgeOS from edge
 

@@ -59,6 +59,6 @@ With cargo working, building EdgeOS Edge because super simple too.
 
 1. `cd` into `edge-os/edge`
 2. do `cargo build --release` to build EdgeOS Cloud for production environment
-3. your built binaries will be in `edge-os/edge/target/` folder
+3. your built binaries will be in `edge-os/edge/target/` folder. If you follow the instructions above, the location of your executable file will be at `edge-os/edge/target/edge-os-edge`. 
 
 Please refer to the following post to know how to use it.

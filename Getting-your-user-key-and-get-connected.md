@@ -11,7 +11,9 @@ You will then find your API token and the expiration time.
 Place the API token in your header as shown below with all the API endpoints:
 
 ```
-curl -H 'Authorization: Bearer <place-your-API-token-here>' -H 'Content-Type: application/json; charset=utf-8'  https://edgeos.sailoi.com/api/v1/list_edges
+curl -H 'Authorization: Bearer <place-your-API-token-here>' \
+     -H 'Content-Type: application/json; charset=utf-8'  \
+     https://edgeos.sailoi.com/api/v1/list_edges
 ```
 
 The system will provide you with a new API token when the old one expires. All you need to do is to get the updated one at [https://edgeos.sailoi.com/me](https://edgeos.sailoi.com/me) when it's expired.
@@ -24,7 +26,9 @@ Method: GET
 You are able to get all the edges associated with your account with an API request like this:
 
 ```
-curl -H 'Authorization: Bearer <place-your-API-token-here>' -H 'Content-Type: application/json; charset=utf-8'  https://edgeos.sailoi.com/api/v1/list_edges
+curl -H 'Authorization: Bearer <place-your-API-token-here>' \ 
+     -H 'Content-Type: application/json; charset=utf-8' \
+     https://edgeos.sailoi.com/api/v1/list_edges
 ```
 
 Here is some result example:
@@ -56,7 +60,9 @@ Method: POST
 Example:
 
 ```
-curl -X POST -H 'Authorization: Bearer <place-your-API-token-here>' -H 'Content-Type: application/json; charset=utf-8' https://edgeos.sailoi.com/api/v1/ssh_connect/<edge_id>
+curl -X POST -H 'Authorization: Bearer <place-your-API-token-here>' \
+     -H 'Content-Type: application/json; charset=utf-8' \
+     https://edgeos.sailoi.com/api/v1/ssh_connect/<edge_id>
 ```
 
 Result example:
